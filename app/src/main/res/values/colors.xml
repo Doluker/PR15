@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_dark">#1F2C2C</color>
+    <color name="button_teal">#7B9A92</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="card_bg">#F5F5F5</color>
+    <color name="card_white">#F7F3F0</color>
+    <color name="text_gray">#BEC2C2</color>
+    <color name="btn_dark">#253334</color>
+    <color name="profile_accent_blue">#40BFFF</color>
+    <color name="plus_green">#71B17A</color>
+    <color name="time_overlay">#CCFFFFFF</color>
+    <color name="button_teal_login">#7B9A92</color>
+    <color name="input_line_gray">#66FFFFFF</color>
+</resources>

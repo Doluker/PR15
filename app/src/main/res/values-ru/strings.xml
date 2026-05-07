@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PR15</string>
+
+    <string name="welcome_title">ПРИВЕТ</string>
+    <string name="onboarding_subtitle">Наслаждайся отборочными.\nБудь внимателен.\nДелай хорошо.</string>
+    <string name="btn_login_acc">Войти в аккаунт</string>
+    <string name="register_prompt">Еще нет аккаунта? Зарегистрируйтесь</string>
+
+    <string name="login_title">Вход</string>
+    <string name="btn_sign_in">Войти</string>
+    <string name="btn_register">Регистрация</string>
+    <string name="hint_email">Электронная почта</string>
+    <string name="hint_password">Пароль</string>
+    <string name="profile">Профиль</string>
+
+    <string name="welcome_user">С возвращением, Эмиль!</string>
+    <string name="mood_question">Каким ты себя ощущаешь сегодня?</string>
+    <string name="mood_calm">Спокойным</string>
+    <string name="mood_relax">Расслабленным</string>
+    <string name="mood_focus">Сосредоточенным</string>
+    <string name="mood_anxious">Взволнованным</string>
+    <string name="card_title_placeholder">Заголовок блока</string>
+    <string name="card_desc_placeholder">Кратенькое описание блока с двумя строчками</string>
+    <string name="btn_more">подробнее</string>
+
+    <string name="user_name">Эмиль</string>
+    <string name="btn_exit">выход</string>
+    <string name="btn_delete">удалить</string>
+    <string name="btn_close">закрыть</string>
+
+    <string name="stub_listen">Тут будет прослушивание</string>
+    <string name="stub_menu">Тут будет меню</string>
+    <string name="stub_register">Тут будет регистрация</string>
+</resources>

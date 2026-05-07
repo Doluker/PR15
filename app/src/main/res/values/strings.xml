@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PR15</string>
+
+    <string name="welcome_title">HELLO</string>
+    <string name="onboarding_subtitle">Enjoy the qualifiers.\nBe careful.\nDo well.</string>
+    <string name="btn_login_acc">Login to Account</string>
+    <string name="register_prompt">No account yet? Register</string>
+
+    <string name="login_title">Sign in</string>
+    <string name="btn_sign_in">Sign in</string>
+    <string name="btn_register">Register</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="profile">Profile</string>
+
+    <string name="welcome_user">Welcome back, Emil!</string>
+    <string name="mood_question">How are you feeling today?</string>
+    <string name="mood_calm">Calm</string>
+    <string name="mood_relax">Relaxed</string>
+    <string name="mood_focus">Focused</string>
+    <string name="mood_anxious">Anxious</string>
+    <string name="card_title_placeholder">Block Title</string>
+    <string name="card_desc_placeholder">Short block description with two lines</string>
+    <string name="btn_more">more</string>
+
+    <string name="user_name">Emil</string>
+    <string name="btn_exit">exit</string>
+    <string name="btn_delete">delete</string>
+    <string name="btn_close">close</string>
+
+    <string name="stub_listen">Listen will be here</string>
+    <string name="stub_menu">Menu will be here</string>
+    <string name="stub_register">Registration will be here</string>
+</resources>
